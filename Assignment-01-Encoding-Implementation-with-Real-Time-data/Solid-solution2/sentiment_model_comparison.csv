@@ -1,0 +1,5 @@
+Model,Features,Accuracy,Precision,Recall,F1-Score
+Logistic Regression,BoW,0.9545,0.9474,1.0,0.973
+Logistic Regression,TF-IDF,0.9091,0.9,1.0,0.9474
+Multinomial Naive Bayes,BoW,0.9545,0.9474,1.0,0.973
+Multinomial Naive Bayes,TF-IDF,0.9545,0.9474,1.0,0.973
